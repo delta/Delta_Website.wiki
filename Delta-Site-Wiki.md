@@ -1,16 +1,12 @@
-Delta Website News,Bugs&TODO
-1. Tasks:
-1. 1.
-1. 2.
-1. 3.
+Delta Website News,Bugs & TODO
+Tasks:
+1. 
 
-1. TODO:
-1. 1.
-1. 2.
-1. 3.
+TODO:
+1. 
 
-1. Bugs:
-1. 1.
-1. 2.
-1. 3.
+
+Bugs:
+1. 
+
 

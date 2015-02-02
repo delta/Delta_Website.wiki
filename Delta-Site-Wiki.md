@@ -1,15 +1,15 @@
 Delta Website News,Bugs&TODO
-Tasks
+Tasks:
 1.
 2.
 3.
 
-TODO
+TODO:
 1.
 2.
 3.
 
-Bugs
+Bugs:
 1.
 2.
 3.
